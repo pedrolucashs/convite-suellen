@@ -3,16 +3,16 @@
 // =====================================================================
 const CONFIG = {
   // Data e hora da festa (horário de Fortaleza, -03:00)
-  dataFesta: "2027-01-30T19:00:00-03:00",
+  dataFesta: "2027-01-30T18:00:00-03:00",
 
   // Até quando dá para confirmar (último dia, 23:59)
   prazoConfirmacao: "2027-01-15T23:59:59-03:00",
 
   // Local
-  localNome: "NOME DO SALÃO / ESPAÇO",
-  endereco: "Rua Faz de Conta, 123 – Cidade que fica no Brasi", // TROCAR pelo endereço real
+  localNome: "Villa Letícia",
+  endereco: "Villa Letícia Rua do abc - Parajuru, Beberibe - CE, 62848-000, Brasil", // TROCAR pelo endereço real
   // Link "Compartilhar" do Google Maps (ex.: https://maps.app.goo.gl/xxxx)
-  linkMapa: "https://maps.google.com/?q=Rua+Alegre+123",
+  linkMapa: "https://maps.app.goo.gl/KDgdXQqq8tZ2B8dj6",
 
   // WhatsApp de quem recebe as confirmações: 55 + DDD + número, só dígitos
   whatsapp: "558896301035",
@@ -23,12 +23,12 @@ const CONFIG = {
   // Presentes: deixe a lista vazia [] para esconder
   presentes: [
     "Perfumes e cremes",
-    "Bijuterias e acessórios",
+    "Bolsas",
+    "Calçados (tamanho 37)",
     "Roupas (tamanho P)",
-    "Livros",
   ],
 
   // PIX: deixe chavePix vazia "" para esconder
-  chavePix: "sususuellen@susu.com",
-  nomePix: "Nome do titular – Banco",
+  chavePix: "suellenoliveira3421@gmail.com",
+  nomePix: "Suellen de Oliveira Correia – Picpay",
 };

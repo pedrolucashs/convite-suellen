@@ -29,7 +29,8 @@
 
   // ---------- Textos ----------
   $("texto-data").textContent = `dia ${fmtData(dataFesta)} às ${fmtHora(dataFesta)}`;
-  $("texto-endereco").textContent = `na ${CONFIG.endereco}`;
+  // na capa vai só o resumo do local (localCurto); o endereço completo fica no cartão "Local"
+  $("texto-endereco").textContent = `na ${CONFIG.localCurto || CONFIG.endereco}`;
   $("local-nome").textContent = CONFIG.localNome;
   $("local-endereco").textContent = CONFIG.endereco;
   $("local-data").textContent = `${fmtData(dataFesta)} · ${fmtHora(dataFesta)}`;

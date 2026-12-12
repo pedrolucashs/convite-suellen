@@ -8,6 +8,9 @@ const CONFIG = {
   // Até quando dá para confirmar (último dia, 23:59)
   prazoConfirmacao: "2027-01-15T23:59:59-03:00",
 
+  //Local curto da capa
+  localCurto: "Villa Letícia - Parajuru",
+
   // Local
   localNome: "Villa Letícia",
   endereco: "Villa Letícia Rua do abc - Parajuru, Beberibe - CE, 62848-000, Brasil", // TROCAR pelo endereço real
